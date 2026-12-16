@@ -2,6 +2,7 @@
   "name": "pinky-swear",
   "description": "promisified EventEmitter",
   "version": "2.1.0",
+  "license": "MIT",
   "author": {
     "name": "David Straub",
     "email": "himself@davidstraub.com",
