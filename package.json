@@ -10,12 +10,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/straub/pinky-swear.git"
+    "url": "git+https://github.com/straub/pinky-swear.git"
   },
   "main": "pinky-swear.js",
   "types": "pinky-swear.d.ts",
   "scripts": {
-    "test": "./node_modules/.bin/mocha"
+    "test": "mocha"
   },
   "files": [
     "pinky-swear.js",
