@@ -8,3 +8,7 @@ promisified EventEmitter.
 ```bash
 npm test
 ```
+
+## License
+
+[MIT](LICENSE) © David Straub
